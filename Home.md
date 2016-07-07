@@ -31,11 +31,11 @@ This project is forked from [Pascal Voitot's excellent JsZipper project](https:/
 
 ### Branching
 
-There seems no single best practice for what this project aims to achieve. Any given release tracks against a specific upstream release, including—when necessary—modications to accomodate changes in a dependency. Those changes must also be versioned.
+There seems no single best practice for what this project aims to achieve. Any given release tracks against a specific upstream release, including—when necessary—modifications to accommodate changes in a dependency. Those changes must also be versioned.
 
 Branches are named to encode the upstream version _and_ Play JSON version. Following closely [Semantic Version](http://semver.org/) convensions, it uses only digits. The least significant digit of this scheme is excluded, and made part of tagged releases only.
 
-In concrete terms, names are, where _a_, _b_, and _c_ are the upstream's major, monior, and patch numbers, while _x_ designates _this project's version_, as follows:
+In concrete terms, names are, where _a_, _b_, and _c_ are the upstream's major, minor, and patch numbers, while _x_ designates _this project's version_, as follows:
 
 | Upstream | Play JSON 2.3 | Play JSON 2.4 | Play JSON 2.5 |
 | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ In concrete terms, names are, where _a_, _b_, and _c_ are the upstream's major, 
 
 As of this writing, upstream is maintained against Play JSON 2.3, and so the v*a*._b_._c_.23._x_ will receives patches which are then merged to its siblings. If that changes—say to 2.4—the v*a*._b_._c_.24._x_ will receive patches to be shared in similar fashion.
 
-For this reason, there is no sensible state for `master`. However, a `master` branch is typically expected. It remains empty, containing only common documentation which may be referenced from individual branches.
+For this reason, there is no sensible state for `master`, and it has been removed—replaced with the branch tracking upstream changes.
 
 ## Installing
 
