@@ -58,14 +58,23 @@ resolvers +=
 
 Then append the appropriate dependency, depending on which version of Play JSON your project uses.
 
-For 2.3.x, use:
+#### Play JSON 2.3.x
+
+Release:
 
 ```scala
 libraryDependencies +=
-  "consulting.ahlers" %% "play-json-zipper" % "1.2.0.23.2-SNAPSHOT"
+  "consulting.ahlers" %% "play-json-zipper" % "1.2.0.23.2"
 ```
 
-For 2.4.x, use:
+Or snapshot:
+
+```scala
+libraryDependencies +=
+  "consulting.ahlers" %% "play-json-zipper" % "1.2.0.23.3-SNAPSHOT"
+```
+
+#### Play JSON 2.4.x
 
 _Coming soon._
 
@@ -76,7 +85,7 @@ libraryDependencies +=
 ```
 -->
 
-And, finally, for 2.5.x, use:
+#### Play JSON 2.5.x
 
 _Coming soon._
 
