@@ -15,8 +15,7 @@ Play JSON advanced (and monadic) manipulations. Per the original author's notes,
 Add Ahlers Consulting's repository to your resolvers:
 
 ```scala
-resolvers +=
-  "Ahlers Consulting" at "http://michaelahlers-public.s3-website-us-east-1.amazonaws.com/Artifacts"
+resolvers += "Ahlers Consulting" at "http://artifacts.ahlers.consulting"
 ```
 
 Then append the appropriate dependency, depending on which version of Play JSON your project uses.
@@ -26,15 +25,7 @@ Then append the appropriate dependency, depending on which version of Play JSON 
 Release:
 
 ```scala
-libraryDependencies +=
-  "consulting.ahlers" %% "play-json-zipper" % "1.2.0.23.2"
-```
-
-Or snapshot:
-
-```scala
-libraryDependencies +=
-  "consulting.ahlers" %% "play-json-zipper" % "1.2.0.23.3-SNAPSHOT"
+libraryDependencies += "consulting.ahlers" %% "play-json-zipper" % "1.2.0.23.2"
 ```
 
 #### Play JSON 2.4.x
