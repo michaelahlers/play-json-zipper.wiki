@@ -6,7 +6,7 @@ Play JSON advanced (and monadic) manipulations. Per the original author's notes,
 
 | | [**Play JSON 2.3**](https://playframework.com/documentation/2.3.x/ScalaJson) | [**Play JSON 2.4**](https://playframework.com/documentation/2.4.x/ScalaJson) | [**Play JSON 2.5**](https://playframework.com/documentation/2.5.x/ScalaJson) |
 | --- | --- | --- | --- |
-| CI | [![Build Status](https://travis-ci.org/michaelahlers/mandubian-play-json-zipper.svg?branch=v1.2.0.23)](https://travis-ci.org/michaelahlers/play-json-zipper) | _Pending_ | _Pending_ |
+| CI | [![Build Status](https://travis-ci.org/michaelahlers/play-json-zipper.svg?branch=v1.2.0.23)](https://travis-ci.org/michaelahlers/play-json-zipper) | _Pending_ | _Pending_ |
 
 ## Abstract
 
