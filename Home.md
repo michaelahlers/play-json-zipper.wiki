@@ -49,11 +49,11 @@ For this reason, there is no sensible state for `master`, and it has been remove
 
 ### SBT
 
-If not already present, add Sonatype's OSS releases repository to your project with:
+If not already present, add Ahlers Consulting's repository to your resolvers:
 
 ```scala
-resolvers += 
-  "Sonatype OSS (releases)" at "https://oss.sonatype.org/content/repositories/releases"
+resolvers +=
+  "Ahlers Consulting" at "http://michaelahlers-public.s3-website-us-east-1.amazonaws.com/Artifacts"
 ```
 
 Then append the appropriate dependency, depending on which version of Play JSON your project uses.
@@ -62,19 +62,27 @@ For 2.3.x, use:
 
 ```scala
 libraryDependencies +=
-  "com.github.michaelahlers" %% "play-json-zipper" % "1.2.0.23.0"
+  "consulting.ahlers" %% "play-json-zipper" % "1.2.0.23.2-SNAPSHOT"
 ```
 
-For 2.4.x, use (_in development_):
+For 2.4.x, use:
 
+_Coming soon._
+
+<!--
 ```scala
 libraryDependencies +=
-  "com.github.michaelahlers" %% "play-json-zipper" % "1.2.0.24.0"
+  "com.github.michaelahlers" %% "play-json-zipper" % "1.2.0.24.0-SNAPSHOT"
 ```
+-->
 
-And, finally, for 2.5.x, use (_in development_):
+And, finally, for 2.5.x, use:
 
+_Coming soon._
+
+<!--
 ```scala
 libraryDependencies +=
-  "com.github.michaelahlers" %% "play-json-zipper" % "1.2.0.25.0"
+  "com.github.michaelahlers" %% "play-json-zipper" % "1.2.0.25.0-SNAPSHOT"
 ```
+-->
