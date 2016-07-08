@@ -12,7 +12,7 @@ Play JSON advanced (and monadic) manipulations. Per the original author's notes,
 
 ### SBT
 
-If not already present, add Ahlers Consulting's repository to your resolvers:
+Add Ahlers Consulting's repository to your resolvers:
 
 ```scala
 resolvers +=
