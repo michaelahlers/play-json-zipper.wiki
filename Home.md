@@ -6,7 +6,7 @@ Play JSON advanced (and monadic) manipulations. Per the original author's notes,
 
 | | [**Play JSON 2.3**](https://playframework.com/documentation/2.3.x/ScalaJson) | [**Play JSON 2.4**](https://playframework.com/documentation/2.4.x/ScalaJson) | [**Play JSON 2.5**](https://playframework.com/documentation/2.5.x/ScalaJson) |
 | --- | --- | --- | --- |
-| CI | [![Build Status](https://travis-ci.org/michaelahlers/play-json-zipper.svg?branch=v1.2.0.23)](https://travis-ci.org/michaelahlers/play-json-zipper) | _Pending_ | _Pending_ |
+| CI | [![Build Status](https://travis-ci.org/michaelahlers/play-json-zipper.svg?branch=v1.2.0.23)](https://travis-ci.org/michaelahlers/play-json-zipper) | [![Build Status](https://travis-ci.org/michaelahlers/play-json-zipper.svg?branch=v1.2.0.24)](https://travis-ci.org/michaelahlers/play-json-zipper) | [![Build Status](https://travis-ci.org/michaelahlers/play-json-zipper.svg?branch=v1.2.0.25)](https://travis-ci.org/michaelahlers/play-json-zipper) |
 
 ## Installing
 
@@ -22,33 +22,21 @@ Then append the appropriate dependency, depending on which version of Play JSON 
 
 #### Play JSON 2.3.x
 
-Release:
-
 ```scala
 libraryDependencies += "consulting.ahlers" %% "play-json-zipper" % "1.2.0.23.2"
 ```
 
 #### Play JSON 2.4.x
 
-_Coming soon._
-
-<!--
 ```scala
-libraryDependencies +=
-  "com.github.michaelahlers" %% "play-json-zipper" % "1.2.0.24.0-SNAPSHOT"
+libraryDependencies += "consulting.ahlers" %% "play-json-zipper" % "1.2.0.24.0"
 ```
--->
 
 #### Play JSON 2.5.x
 
-_Coming soon._
-
-<!--
 ```scala
-libraryDependencies +=
-  "com.github.michaelahlers" %% "play-json-zipper" % "1.2.0.25.0-SNAPSHOT"
+libraryDependencies += "consulting.ahlers" %% "play-json-zipper" % "1.2.0.25.0"
 ```
--->
 
 ## Description
 
